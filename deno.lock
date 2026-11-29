@@ -12,7 +12,7 @@
     "jsr:@std/path@^1.1.5": "1.1.6",
     "jsr:@std/path@^1.1.6": "1.1.6",
     "jsr:@std/testing@^1.0.21": "1.0.21",
-    "npm:@sveltejs/kit@^3.4.0": "3.4.0_svelte@5.59.1_vite@8.3.8",
+    "npm:@sveltejs/kit@^3.4.0": "3.4.0_svelte@5.59.2_vite@8.3.8",
     "npm:changelogithub@*": "0.13.7",
     "npm:cronstrue@*": "2.50.0",
     "npm:css-selector-extract@^4.0.1": "4.0.1",
@@ -20,7 +20,7 @@
     "npm:pathe@^1.1.2": "1.1.2",
     "npm:pathe@^2.0.3": "2.0.3",
     "npm:query-string@10": "10.0.0",
-    "npm:svelte@^5.59.1": "5.59.1",
+    "npm:svelte@^5.59.2": "5.59.2",
     "npm:ufo@^1.6.4": "1.6.4",
     "npm:unconfig@^7.5.0": "7.5.0",
     "npm:vite@^8.3.8": "8.3.8"
@@ -244,7 +244,7 @@
         "acorn"
       ]
     },
-    "@sveltejs/kit@3.4.0_svelte@5.59.1_vite@8.3.8": {
+    "@sveltejs/kit@3.4.0_svelte@5.59.2_vite@8.3.8": {
       "integrity": "sha512-0GBSN4rR/IptM40J5knl2lU/BFTP4U5mF+dXBE5VyHuBI5+bf/Zs3YzrAVKrqidZ9CRj9NUaHb0rxzFNkfUw6g==",
       "dependencies": [
         "@jridgewell/trace-mapping",
@@ -252,7 +252,7 @@
         "@standard-schema/spec",
         "@sveltejs/vite-plugin-svelte",
         "cookie",
-        "devalue",
+        "devalue@5.9.4",
         "esm-env",
         "magic-string@1.4.5",
         "mrmime",
@@ -262,7 +262,7 @@
       ],
       "bin": true
     },
-    "@sveltejs/vite-plugin-svelte@7.3.1_svelte@5.59.1_vite@8.3.8": {
+    "@sveltejs/vite-plugin-svelte@7.3.1_svelte@5.59.2_vite@8.3.8": {
       "integrity": "sha512-ZPsLN8B1e/En+Ak5s4V7srFDT532oS0qieLsQwu63NGKsS+iAjoO2Js1BochlHlglcU+Pt7WAO3C5Ee+4f6gVA==",
       "dependencies": [
         "deepmerge",
@@ -472,6 +472,9 @@
     },
     "devalue@5.9.4": {
       "integrity": "sha512-sPAT4pztbu6586/hrhOnMKS17IJrvg12mXiSPSS3W5qDeN2RGgvZ0diZCm31dBbnevfVmujNO3IM2wrS4Y2Rhg=="
+    },
+    "devalue@6.0.4": {
+      "integrity": "sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA=="
     },
     "dotenv@16.4.5": {
       "integrity": "sha512-ZmdL2rui+eB2YwhsWzjInR8LldtZHGDoQ1ugH85ppHKwpUHL7j7rN0Ti9NCnGiQbhaZ11FpR+7ao1dNsmduNUg=="
@@ -997,8 +1000,8 @@
     "strip-final-newline@3.0.0": {
       "integrity": "sha512-dOESqjYr96iWYylGObzd39EuNTa5VJxyvVAEm5Jnh7KGo75V43Hk1odPQkNDyXNmUR6k+gEiDVXnjB8HJ3crXw=="
     },
-    "svelte@5.59.1": {
-      "integrity": "sha512-ADG20W/jYSQut/79AavRRfbXQYebFKMVWT/xAbjVVZfZA4XzIoFfcpanEfYTyN+uWQUaPP+nstFx4qVKwEVnQQ==",
+    "svelte@5.59.2": {
+      "integrity": "sha512-XsSgJYzoRJ1GfD5IOJorwRy77eIEv8I1p+3wDQGkDIEbVd8BFXCy4PTQ8diPtuazRRHq6IWidBg2m3rDrqNtcA==",
       "dependencies": [
         "@jridgewell/remapping",
         "@jridgewell/sourcemap-codec",
@@ -1008,7 +1011,7 @@
         "aria-query",
         "axobject-query",
         "clsx",
-        "devalue",
+        "devalue@6.0.4",
         "esm-env",
         "esrap",
         "is-reference",
@@ -1125,7 +1128,7 @@
       "npm:magic-string@^1.4.5",
       "npm:pathe@^2.0.3",
       "npm:query-string@10",
-      "npm:svelte@^5.59.1",
+      "npm:svelte@^5.59.2",
       "npm:ufo@^1.6.4",
       "npm:unconfig@^7.5.0",
       "npm:vite@^8.3.8"
