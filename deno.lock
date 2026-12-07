@@ -20,7 +20,7 @@
     "npm:pathe@^1.1.2": "1.1.2",
     "npm:pathe@^2.0.3": "2.0.3",
     "npm:query-string@10": "10.0.0",
-    "npm:svelte@^5.60.0": "5.60.2",
+    "npm:svelte@^5.60.2": "5.60.2",
     "npm:ufo@^1.6.4": "1.6.4",
     "npm:unconfig@^7.5.0": "7.5.0",
     "npm:vite@^8.4.1": "8.4.1"
@@ -1095,7 +1095,7 @@
       "npm:magic-string@^1.4.5",
       "npm:pathe@^2.0.3",
       "npm:query-string@10",
-      "npm:svelte@^5.60.0",
+      "npm:svelte@^5.60.2",
       "npm:ufo@^1.6.4",
       "npm:unconfig@^7.5.0",
       "npm:vite@^8.4.1"
