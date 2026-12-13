@@ -19,7 +19,7 @@
     "npm:magic-string@^1.4.5": "1.4.5",
     "npm:pathe@^1.1.2": "1.1.2",
     "npm:pathe@^2.0.3": "2.0.3",
-    "npm:query-string@10": "10.0.0",
+    "npm:query-string@^10.0.1": "10.0.1",
     "npm:svelte@^5.60.2": "5.60.2",
     "npm:ufo@^1.6.4": "1.6.4",
     "npm:unconfig@^7.5.0": "7.5.0",
@@ -865,8 +865,8 @@
     "quansync@1.0.0": {
       "integrity": "sha512-5xZacEEufv3HSTPQuchrvV6soaiACMFnq1H8wkVioctoH3TRha9Sz66lOxRwPK/qZj7HPiSveih9yAyh98gvqA=="
     },
-    "query-string@10.0.0": {
-      "integrity": "sha512-QYodx/Ywk8lCcOmsyupXVN91yWPAdjq0xVqE2FE2BHFYnma71C8txR8JCBptjzoUpkfAK7Qjua9VjYRTru4LYg==",
+    "query-string@10.0.1": {
+      "integrity": "sha512-DomU7H6OZqUL42OM7JgUAqeO6Mti6RkjukP0i2Q0Zq9n34QQoNiL+Whpzm/s3GXfCBkuXTFlvzczWMvhbeSdpw==",
       "dependencies": [
         "filter-obj",
         "split-on-first"
@@ -1087,7 +1087,7 @@
       "npm:css-selector-extract@^4.0.1",
       "npm:magic-string@^1.4.5",
       "npm:pathe@^2.0.3",
-      "npm:query-string@10",
+      "npm:query-string@^10.0.1",
       "npm:svelte@^5.60.2",
       "npm:ufo@^1.6.4",
       "npm:unconfig@^7.5.0",
