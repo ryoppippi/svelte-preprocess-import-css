@@ -23,7 +23,7 @@
     "npm:svelte@^5.61.1": "5.61.1",
     "npm:ufo@^1.6.4": "1.6.4",
     "npm:unconfig@^7.5.0": "7.5.0",
-    "npm:vite@^8.4.3": "8.4.4"
+    "npm:vite@^8.4.4": "8.4.4"
   },
   "jsr": {
     "@cross/runtime@1.0.0": {
@@ -1091,7 +1091,7 @@
       "npm:svelte@^5.61.1",
       "npm:ufo@^1.6.4",
       "npm:unconfig@^7.5.0",
-      "npm:vite@^8.4.3"
+      "npm:vite@^8.4.4"
     ]
   }
 }
