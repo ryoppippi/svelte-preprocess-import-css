@@ -12,7 +12,7 @@
     "jsr:@std/path@^1.1.5": "1.1.6",
     "jsr:@std/path@^1.1.6": "1.1.6",
     "jsr:@std/testing@^1.0.21": "1.0.21",
-    "npm:@sveltejs/kit@^3.5.3": "3.5.3_svelte@5.63.0_vite@8.4.4",
+    "npm:@sveltejs/kit@^3.5.3": "3.5.3_svelte@5.63.0_vite@8.4.5",
     "npm:changelogithub@*": "0.13.7",
     "npm:cronstrue@*": "2.50.0",
     "npm:css-selector-extract@^4.0.1": "4.0.1",
@@ -23,7 +23,7 @@
     "npm:svelte@^5.63.0": "5.63.0",
     "npm:ufo@^1.6.4": "1.6.4",
     "npm:unconfig@^7.5.0": "7.5.0",
-    "npm:vite@^8.4.4": "8.4.4"
+    "npm:vite@^8.4.5": "8.4.5"
   },
   "jsr": {
     "@cross/runtime@1.0.0": {
@@ -215,7 +215,7 @@
         "acorn"
       ]
     },
-    "@sveltejs/kit@3.5.3_svelte@5.63.0_vite@8.4.4": {
+    "@sveltejs/kit@3.5.3_svelte@5.63.0_vite@8.4.5": {
       "integrity": "sha512-87dwvu2YMLSnrlwycC0m1wvWYVzeToRJMQ0w7KUWslGYHIS7MD/B/hRirbh5W2BshyAwT0OO3ul3F9QgDQED3Q==",
       "dependencies": [
         "@jridgewell/trace-mapping",
@@ -233,7 +233,7 @@
       ],
       "bin": true
     },
-    "@sveltejs/vite-plugin-svelte@7.3.3_svelte@5.63.0_vite@8.4.4": {
+    "@sveltejs/vite-plugin-svelte@7.3.3_svelte@5.63.0_vite@8.4.5": {
       "integrity": "sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==",
       "dependencies": [
         "obug",
@@ -1032,8 +1032,8 @@
     "untildify@4.0.0": {
       "integrity": "sha512-KK8xQ1mkzZeg9inewmFVDNkg3l5LUhoq9kN6iWYB/CC9YMG8HA+c1Q8HwDe6dEX7kErrEVNVBO3fWsVq5iDgtw=="
     },
-    "vite@8.4.4": {
-      "integrity": "sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==",
+    "vite@8.4.5": {
+      "integrity": "sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==",
       "dependencies": [
         "lightningcss",
         "picomatch@4.0.7",
@@ -1047,7 +1047,7 @@
       ],
       "bin": true
     },
-    "vitefu@1.1.4_vite@8.4.4": {
+    "vitefu@1.1.4_vite@8.4.5": {
       "integrity": "sha512-qbEIDswfXH3x3IYRMScl/bf1AVW0dn7Z8qkr7g7nohkusfuC7tcFa7t5EoTOz60AunosLM9sDrDjHxsX+Up+CQ==",
       "dependencies": [
         "vite"
@@ -1087,7 +1087,7 @@
       "npm:svelte@^5.63.0",
       "npm:ufo@^1.6.4",
       "npm:unconfig@^7.5.0",
-      "npm:vite@^8.4.4"
+      "npm:vite@^8.4.5"
     ]
   }
 }
